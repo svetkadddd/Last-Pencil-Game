@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module external.linked.project.id=":Topics-Polymorphism-Polymorphism" external.linked.project.path="$MODULE_DIR$/../../../../../Topics/Polymorphism/Polymorphism" external.root.project.path="$MODULE_DIR$/../../../../.." external.system.id="GRADLE" external.system.module.group="Last Pencil (Java)1" external.system.module.version="unspecified" type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$/../../../../../Topics/Polymorphism/Polymorphism">
+      <excludeFolder url="file://$MODULE_DIR$/../../../../../Topics/Polymorphism/Polymorphism/.gradle" />
+      <excludeFolder url="file://$MODULE_DIR$/../../../../../Topics/Polymorphism/Polymorphism/build" />
+      <excludeFolder url="file://$MODULE_DIR$/../../../../../Topics/Polymorphism/Polymorphism/out" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>
