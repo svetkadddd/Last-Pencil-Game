@@ -83,7 +83,7 @@ public class Main {
                     System.out.println("Too many pencils were taken");
                 } else {
                     break;
-                } //
+                } // comment
             }
 
             pencilsOnTable -= removePencils;
